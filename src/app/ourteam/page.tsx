@@ -168,10 +168,10 @@ const firstYear = [
     imageClassName: "object-top origin-[20%_40%] scale-125 group-hover:scale-[1.375]"
   },
   {
-    name: "Rashmita",
+    name: "Rashmitha R",
     description: "Student Member",
     imageSrc: "/images/OTImages/Rashmita.jpg",
-    imageAlt: "Rashmita",
+    imageAlt: "Rashmitha R",
     imageClassName: "origin-[50%_60%] scale-150 group-hover:scale-[1.65]"
   },
   {
@@ -231,10 +231,10 @@ const firstYear = [
     imageClassName: "origin-[48%_32%] scale-[2.2] group-hover:scale-[2.4]"
   },
   {
-    name: "Nisarga",
+    name: "Nisarga M",
     description: "Student Member",
     imageSrc: "/images/OTImages/Nisarga.jpg",
-    imageAlt: "Nisarga",
+    imageAlt: "Nisarga M",
     imageClassName: "origin-[41%_14%] scale-[2.25] group-hover:scale-[2.4]"
   },
   {
