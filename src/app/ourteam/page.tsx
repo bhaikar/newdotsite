@@ -142,7 +142,8 @@ const secondYear= [
       description: "Student Member",
       imageSrc: "/images/OTImages/Prajwal.jpg",
       imageAlt: "Prajwal"
-    }
+    },
+    { name: "Vismitha", description: "Student Member" }
 ];
 
 const firstYear = [
@@ -193,7 +194,8 @@ const firstYear = [
   { name: "Sahana Y", description: "Student Member" },
   { name: "Adithya.B.E", description: "Student Member" },
   { name: "Preetham N", description: "Student Member" },
-  { name: "Nisarga", description: "Student Member" }
+  { name: "Nisarga", description: "Student Member" },
+  { name: "Shashank", description: "Student Member" }
 ];
 
 const OurTeam = () => {
