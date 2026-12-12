@@ -114,7 +114,7 @@ const secondYear= [
         },
     {
       name: "Kishor E",
-      description: "Student Member",
+      description: "Treasurer",
         imageSrc: "/images/OTImages/Kishor.jpeg",
         imageAlt: "Kishor"
         },
