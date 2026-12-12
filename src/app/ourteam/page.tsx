@@ -143,7 +143,13 @@ const secondYear= [
       imageSrc: "/images/OTImages/Prajwal.jpg",
       imageAlt: "Prajwal"
     },
-    { name: "Vismitha", description: "Student Member" }
+    {
+      name: "Vismitha",
+      description: "Student Member",
+      imageSrc: "/images/OTImages/Vismitha.jpg",
+      imageAlt: "Vismitha",
+      imageClassName: "object-[50%_40%] origin-[97%_19%] scale-[1.65] group-hover:scale-[1.8]"
+    }
 ];
 
 const firstYear = [
@@ -243,14 +249,8 @@ const OurTeam = () => {
                     </div>
                     <h2 className='test-2x1 font-semibold text-[35px] text-white py-10 mb-6'>2nd Years</h2>
                     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-15 md:gap-6 lg:gap-15">
-                        {secondYear.map((member, index) => (
-                            <Card
-                                key={index}
-                                name={member.name}
-                                description={member.description}
-                                imageSrc={member.imageSrc}
-                                imageAlt={member.imageAlt}
-                            />
+                        {secondYear.map((member) => (
+                            <Card key={member.name} {...member} />
                         ))}
                     </div>
                 <section aria-labelledby="first-year-heading" className="text-center">
