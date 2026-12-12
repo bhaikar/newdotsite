@@ -243,7 +243,8 @@ const firstYear = [
     imageSrc: "/images/OTImages/Shashank-1st-year.jpg",
     imageAlt: "Shashank",
     imageClassName: "origin-[65%_20%] scale-150 group-hover:scale-[1.65]"
-  }
+  },
+  { name: "K.S.BHAGAVAN", description: "Student Member" }
 ];
 
 const OurTeam = () => {
