@@ -39,12 +39,6 @@ const fourthYear = [
     imageAlt: "namrath"
   },
   {
-    name: "Nithin H C",
-    description: "General Secretary",
-    imageSrc: "/images/OTImages/Nithin.png",
-    imageAlt: "nithin"
-  },
-  {
     name: "Prasad Malegaon",
     description: "General Secretary",
     imageSrc: "/images/OTImages/PP.png",
