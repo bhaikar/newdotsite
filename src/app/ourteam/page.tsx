@@ -204,10 +204,28 @@ const firstYear = [
   },
   { name: "Varsha HG", description: "Student Member" },
   { name: "Sahana Y", description: "Student Member" },
-  { name: "Adithya.B.E", description: "Student Member" },
+  {
+    name: "Adithya.B.E",
+    description: "Student Member",
+    imageSrc: "/images/OTImages/Adithya-B-E.jpg",
+    imageAlt: "Adithya.B.E",
+    imageClassName: "object-top origin-[45%_12%] scale-150 group-hover:scale-[1.65]"
+  },
   { name: "Preetham N", description: "Student Member" },
-  { name: "Nisarga", description: "Student Member" },
-  { name: "Shashank", description: "Student Member" }
+  {
+    name: "Nisarga",
+    description: "Student Member",
+    imageSrc: "/images/OTImages/Nisarga.jpg",
+    imageAlt: "Nisarga",
+    imageClassName: "origin-[41%_14%] scale-[2.25] group-hover:scale-[2.4]"
+  },
+  {
+    name: "Shashank",
+    description: "Student Member",
+    imageSrc: "/images/OTImages/Shashank-1st-year.jpg",
+    imageAlt: "Shashank",
+    imageClassName: "origin-[65%_20%] scale-150 group-hover:scale-[1.65]"
+  }
 ];
 
 const OurTeam = () => {
