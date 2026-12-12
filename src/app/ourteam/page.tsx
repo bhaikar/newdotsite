@@ -133,7 +133,9 @@ const secondYear= [
     },
     {
       name: "Purvika",
-      description: "Student Member"
+      description: "Student Member",
+      imageSrc: "/images/OTImages/Purvika.jpg",
+      imageAlt: "Purvika"
     },
     {
       name: "Prajwal",
