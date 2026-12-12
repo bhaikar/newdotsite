@@ -195,7 +195,13 @@ const firstYear = [
     imageAlt: "Harshith",
     imageClassName: "origin-[55%_28%] scale-[1.75] group-hover:scale-[1.925]"
   },
-  { name: "Monisha M", description: "Student Member" },
+  {
+    name: "Monisha M",
+    description: "Student Member",
+    imageSrc: "/images/OTImages/Monisha.jpg",
+    imageAlt: "Monisha M",
+    imageClassName: "origin-top scale-[2.4] group-hover:scale-[2.55]"
+  },
   { name: "Varsha HG", description: "Student Member" },
   { name: "Sahana Y", description: "Student Member" },
   { name: "Adithya.B.E", description: "Student Member" },
