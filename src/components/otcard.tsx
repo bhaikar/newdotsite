@@ -7,6 +7,7 @@ const Card = ({
   description = "Job Title",
   imageSrc = "",
   imageAlt = "Person",
+  imageClassName = "group-hover:scale-110",
 }) => {
   return (
     <div className="relative w-55 h-75 bg-gradient-to-br from-slate-800 via-slate-900 to-slate-950 rounded-2xl shadow-2xl shadow-slate-900/50 transition-all duration-700 ease-in-out hover:scale-105 hover:shadow-2xl hover:shadow-cyan-500/20 group cursor-pointer overflow-hidden">
@@ -27,7 +28,7 @@ const Card = ({
             <Image
               src={imageSrc}
               alt={imageAlt}
-              className="w-full h-full object-cover transition-all duration-300 group-hover:scale-110 group-hover:brightness-110"
+              className={`w-full h-full object-cover transition-all duration-300 group-hover:brightness-110 ${imageClassName}`}
               width={400}
               height={320}
             />

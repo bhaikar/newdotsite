@@ -145,7 +145,51 @@ const secondYear= [
     }
 ];
 
-    
+const firstYear = [
+  {
+    name: "Rahul Devareddi",
+    description: "Student Member",
+    imageSrc: "/images/OTImages/Rahul.jpg",
+    imageAlt: "Rahul Devareddi",
+    imageClassName: "object-top origin-[50%_12%] scale-150 group-hover:scale-[1.65]"
+  },
+  {
+    name: "Kashi",
+    description: "Student Member",
+    imageSrc: "/images/OTImages/Kashi.jpg",
+    imageAlt: "Kashi",
+    imageClassName: "object-top origin-[20%_40%] scale-125 group-hover:scale-[1.375]"
+  },
+  {
+    name: "Rashmita",
+    description: "Student Member",
+    imageSrc: "/images/OTImages/Rashmita.jpg",
+    imageAlt: "Rashmita",
+    imageClassName: "origin-[50%_60%] scale-150 group-hover:scale-[1.65]"
+  },
+  {
+    name: "Dhanush",
+    description: "Student Member",
+    imageSrc: "/images/OTImages/Dhanush.jpg",
+    imageAlt: "Dhanush",
+    imageClassName: "object-top origin-[18%_55%] scale-125 group-hover:scale-[1.375]"
+  },
+  {
+    name: "Chirag",
+    description: "Student Member",
+    imageSrc: "/images/OTImages/Chirag.jpg",
+    imageAlt: "Chirag",
+    imageClassName: "origin-[44%_64%] scale-150 group-hover:scale-[1.65]"
+  },
+  {
+    name: "Harshith",
+    description: "Student Member",
+    imageSrc: "/images/OTImages/Harshith.jpg",
+    imageAlt: "Harshith",
+    imageClassName: "origin-[55%_28%] scale-[1.75] group-hover:scale-[1.925]"
+  }
+];
+
 const OurTeam = () => {
     return (
         <div className="main-w-full min-h-screen bg-slate-900">
@@ -200,8 +244,17 @@ const OurTeam = () => {
                                 imageAlt={member.imageAlt}
                             />
                         ))}
-                        </div>
-
+                    </div>
+                <section aria-labelledby="first-year-heading" className="text-center">
+                    <h2 id="first-year-heading" className="font-semibold text-[35px] text-white py-10 mb-6">
+                        1st Years
+                    </h2>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-15 md:gap-6 lg:gap-15">
+                        {firstYear.map((member) => (
+                            <Card key={member.name} {...member} />
+                        ))}
+                    </div>
+                </section>
             </div>
             <Footer />
         </div>
