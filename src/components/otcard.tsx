@@ -5,7 +5,7 @@ import Image from 'next/image';
 const Card = ({
   name = "Person",
   description = "Job Title",
-  imageSrc = "/images/person.png",
+  imageSrc = "",
   imageAlt = "Person",
 }) => {
   return (
@@ -23,13 +23,19 @@ const Card = ({
       {/* Profile Image */}
       <div className="relative mx-auto mt-6 mb-4 group/image">
         <div className="w-35 h-35 rounded-full overflow-hidden border-2 border-slate-600 group-hover:border-cyan-400 transition-all duration-300 group-hover:shadow-lg group-hover:shadow-cyan-400/30 mx-auto">
-          <Image
-            src={imageSrc}
-            alt={imageAlt}
-            className="w-full h-full object-cover transition-all duration-300 group-hover:scale-110 group-hover:brightness-110"
-            width={400}
-            height={320}
-          />
+          {imageSrc ? (
+            <Image
+              src={imageSrc}
+              alt={imageAlt}
+              className="w-full h-full object-cover transition-all duration-300 group-hover:scale-110 group-hover:brightness-110"
+              width={400}
+              height={320}
+            />
+          ) : (
+            <span aria-hidden="true" className="grid h-full place-items-center bg-slate-800 text-4xl font-semibold text-cyan-300">
+              {name.charAt(0).toUpperCase()}
+            </span>
+          )}
         </div>
         {/* Image glow effect */}
         <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-2xl blur-md opacity-0 group-hover:opacity-30 transition-opacity duration-300 -z-10"></div>

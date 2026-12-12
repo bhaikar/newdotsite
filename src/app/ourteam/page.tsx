@@ -67,13 +67,6 @@ const fourthYear = [
     description: "Editorial Head",
     imageSrc: "/images/OTImages/Mariam.png",
     imageAlt: "mariam"
-  },
-  
-  {
-    name: "Geetha H",
-    description: "Creative Director",
-    imageSrc: "/images/OTImages/Geetha.jpg",
-    imageAlt:   "Geetha H"
   }
 ];
 
@@ -137,10 +130,18 @@ const secondYear= [
       description: "Student Member",
         imageSrc: "/images/OTImages/Parinith.jpg",
         imageAlt: "Parinith"
-        }
-    
-
-    ];
+    },
+    {
+      name: "Purvika",
+      description: "Student Member"
+    },
+    {
+      name: "Prajwal",
+      description: "Student Member",
+      imageSrc: "/images/OTImages/Prajwal.jpg",
+      imageAlt: "Prajwal"
+    }
+];
 
     
 const OurTeam = () => {
